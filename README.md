@@ -107,4 +107,11 @@ TypeScript · Node 20 · Vitest · zero runtime dependencies (native `fetch`).
 
 ---
 
+## More e-commerce automation demos
+
+- **[shopify-order-flow](https://github.com/asdakif/shopify-order-flow)** — event-driven per-order automation: new order → Google Sheet + welcome email + Slack, idempotent and fail-soft.
+- More on my GitHub: **[github.com/asdakif](https://github.com/asdakif)**
+
+---
+
 *Built by Akif — automation & backend integration for e-commerce. Need a custom version for your store or workflow? Let's talk.*
