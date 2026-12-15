@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+
+# Generated artifacts (keep one sample report committed for the portfolio)
+reports/*.html
+reports/*.md
+!reports/sample-daily-report.html
+!reports/sample-daily-report.md
+
+# Idempotency state
+.state/

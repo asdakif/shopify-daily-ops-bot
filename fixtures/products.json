@@ -1,0 +1,11 @@
+[
+  { "productId": "p-100", "variantId": "v-100-s", "title": "Classic Tee — S", "sku": "TEE-S", "available": 42 },
+  { "productId": "p-100", "variantId": "v-100-m", "title": "Classic Tee — M", "sku": "TEE-M", "available": 3 },
+  { "productId": "p-100", "variantId": "v-100-l", "title": "Classic Tee — L", "sku": "TEE-L", "available": 27 },
+  { "productId": "p-200", "variantId": "v-200-blk", "title": "Canvas Tote — Black", "sku": "TOTE-BLK", "available": 2 },
+  { "productId": "p-200", "variantId": "v-200-nat", "title": "Canvas Tote — Natural", "sku": "TOTE-NAT", "available": 11 },
+  { "productId": "p-300", "variantId": "v-300-250", "title": "Cold Brew Concentrate 250ml", "sku": "CB-250", "available": 0 },
+  { "productId": "p-400", "variantId": "v-400-std", "title": "Enamel Mug", "sku": "MUG-STD", "available": 58 },
+  { "productId": "p-500", "variantId": "v-500-blue", "title": "Linen Cap — Blue", "sku": "CAP-BLU", "available": 5 },
+  { "productId": "p-500", "variantId": "v-500-sand", "title": "Linen Cap — Sand", "sku": "CAP-SND", "available": 19 }
+]

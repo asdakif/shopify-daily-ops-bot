@@ -1,0 +1,5 @@
+[
+  { "id": "r-900", "orderId": "5008", "orderName": "#1008", "hoursAgo": 6.0, "amount": 12.0, "currencyCode": "USD", "reason": "Customer changed mind" },
+  { "id": "r-901", "orderId": "5002", "orderName": "#1002", "hoursAgo": 10.5, "amount": 18.0, "currencyCode": "USD", "reason": "Damaged on arrival" },
+  { "id": "r-902", "orderId": "4980", "orderName": "#0980", "hoursAgo": 40.0, "amount": 24.0, "currencyCode": "USD", "reason": "Wrong size" }
+]
