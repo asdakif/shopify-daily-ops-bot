@@ -110,6 +110,7 @@ TypeScript · Node 20 · Vitest · zero runtime dependencies (native `fetch`).
 ## More e-commerce automation demos
 
 - **[shopify-order-flow](https://github.com/asdakif/shopify-order-flow)** — event-driven per-order automation: new order → Google Sheet + welcome email + Slack, idempotent and fail-soft.
+- **[shopify-supplier-sync](https://github.com/asdakif/shopify-supplier-sync)** — safe price/stock sync from a supplier feed with a change-ratio guard and dry-run diff.
 - More on my GitHub: **[github.com/asdakif](https://github.com/asdakif)**
 
 ---
